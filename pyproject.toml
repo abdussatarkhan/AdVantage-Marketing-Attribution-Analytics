@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "advantage_marketing_attribution_analytics"
+version = "1.0.0"
+description = "Omnichannel Digital Marketing Attribution & Unit Economics Analytics Warehouse: Markov Chain Multi-Touch Attribution, ROAS Diminishing Returns, and CAC Payback."
+readme = "README.md"
+authors = [
+    { name = "Abdussatar", email = "satarabdus692@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Information Analysis"
+]
